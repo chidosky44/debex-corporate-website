@@ -35,3 +35,6 @@
 .stock-core small{font:10px system-ui;color:var(--muted)}
 .feedback-layout{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
 @media(max-width:850px){.portfolio-card{grid-template-columns:1fr}.portfolio-visual{border-right:0;border-bottom:1px solid var(--line)}.feedback-layout{grid-template-columns:1fr}.links{max-height:calc(100vh - 76px);overflow:auto}}
+
+/* WhatsApp contact access */
+.whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:30;display:flex;align-items:center;gap:10px;padding:11px 17px;border-radius:999px;background:#168b50;color:#fff;box-shadow:0 8px 28px #0008;border:1px solid #49b879;font-size:13px;font-weight:700;transition:transform .2s,background .2s}.whatsapp-float:hover{background:#117642;transform:translateY(-2px)}.whatsapp-symbol{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;border:2px solid #fff;border-radius:50%;font-size:10px;font-weight:800;line-height:1}.whatsapp-label{white-space:nowrap}@media(max-width:560px){.whatsapp-float{right:14px;bottom:14px;padding:10px 13px}.whatsapp-label{font-size:12px}}
