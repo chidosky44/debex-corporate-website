@@ -38,3 +38,58 @@
 
 /* WhatsApp contact access */
 .whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:30;display:flex;align-items:center;gap:10px;padding:11px 17px;border-radius:999px;background:#168b50;color:#fff;box-shadow:0 8px 28px #0008;border:1px solid #49b879;font-size:13px;font-weight:700;transition:transform .2s,background .2s}.whatsapp-float:hover{background:#117642;transform:translateY(-2px)}.whatsapp-symbol{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;border:2px solid #fff;border-radius:50%;font-size:10px;font-weight:800;line-height:1}.whatsapp-label{white-space:nowrap}@media(max-width:560px){.whatsapp-float{right:14px;bottom:14px;padding:10px 13px}.whatsapp-label{font-size:12px}}
+
+
+/* Debex light corporate identity: white, charcoal and gold */
+:root{color-scheme:light;--bg:#ffffff;--panel:#f5f5f2;--gold:#a87922;--gold2:#9a6b18;--ink:#202020;--muted:#626262;--line:#dedbd4}
+body{background:#fff;color:#202020}
+header{background:rgba(255,255,255,.94);border-bottom:1px solid #e5e1d9}
+.brand small{color:#9a6b18}
+.links{color:#4b4b4b}
+.links a:hover,.links a.active{color:#9a6b18}
+.menu{border-color:#d8d3c9;color:#202020}
+.hero{background:radial-gradient(ellipse at 78% 28%,#f5ead4 0,transparent 42%),linear-gradient(135deg,#fff,#faf9f6 65%,#f3f0e9);border-bottom:1px solid #e6e0d5}
+.hero h1 em{color:#a87922}
+.lead{color:#555}
+.btn{border-color:#a87922;color:#fff;background:linear-gradient(120deg,#b88a36,#936316)}
+.btn.secondary{background:#fff;color:#8a611b;border-color:#b88a36}
+.logo-stage{background:#fff;border-color:#d9c49c;box-shadow:0 18px 55px rgba(30,25,15,.10)}
+.section.alt{background:#f5f5f2;border-color:#e5e1d9}
+.section-intro,.page-hero p{color:#626262}
+.card{background:#fff;border-color:#e1ddd5;box-shadow:0 8px 24px rgba(20,20,20,.045)}
+.card .num,.eyebrow,.text-link,.quote-mark{color:#9a6b18}
+.card p,.prose,.prose p{color:#555}
+.ticks li{color:#454545;border-color:#e4e0d8}
+.ticks li:before{color:#a87922}
+.page-hero{background:radial-gradient(ellipse at 85% 20%,#f3e7cf,transparent 45%),#faf9f6;border-color:#e5e0d6}
+.prose h2{color:#202020}
+.prose h3{color:#936719}
+.note{background:#f8f3e9;color:#51452f;border-left-color:#b88a36}
+.contact-panel{border-color:#d9c49c;background:linear-gradient(135deg,#fbf7ef,#fff)}
+.contact-panel a{color:#8c621b}
+footer{background:#202020;color:#d0ccc4;border-color:#3a3731}
+.tagline{color:#d6b36e}
+.rc-line{color:#666}
+.feedback-placeholder{border-color:#e1d7c5;background:linear-gradient(145deg,#faf7f0,#fff)}
+.feedback-placeholder p{color:#626262}
+.status-label{border-color:#d8c49e;color:#8a611b}
+.portfolio-card{background:#fff;border-color:#e1ddd5}
+.portfolio-visual{background:radial-gradient(ellipse at 50% 0%,#f1e4c9,#f8f7f3 72%);border-color:#e1ddd5}
+.visual-top{color:#8a611b}
+.metric-row div{border-color:#e2d7c2;background:#fff}
+.metric-row small{color:#666}
+.metric-row strong{color:#8a611b}
+.bars{border-color:#cdb98f}
+.bars i{background:linear-gradient(0deg,#a87922,#dfc17e)}
+.visual-caption{color:#666}
+.project-type{color:#8a611b}
+.portfolio-copy p{color:#555}
+.portfolio-copy p strong{color:#222}
+.mini-table{border-color:#ded4c1}
+.mini-table div{border-color:#e9e4da;color:#4b463d}
+.mini-table div:first-child{background:#f5eddd;color:#805a19}
+.stock-flow>div:not(.flow-arrow):not(.stock-core){border-color:#ddd2bd;color:#454545}
+.stock-flow span,.flow-arrow{color:#9a6b18}
+.stock-core{border-color:#b88a36;background:#f7f0e2;color:#805a19}
+.stock-core small{color:#666}
+@media(max-width:850px){.links{background:#fff;border-color:#e5e1d9}}
